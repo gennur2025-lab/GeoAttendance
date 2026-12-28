@@ -1,0 +1,30 @@
+{
+  "name": "geoattend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GeoAttend — Cross-platform PWA for student attendance tracking with live camera, GPS stamping, and offline IndexedDB storage. Created by Gennur.",
+  "homepage": "https://gennur2025-lab.github.io/GeoAttendance/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "dexie": "^4.0.11",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "gh-pages": "^6.3.0",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}
